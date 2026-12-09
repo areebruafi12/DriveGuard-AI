@@ -1,0 +1,29 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Model files
+models/*.task
+
+# Personal configuration
+data/workflows.json
+data/settings.json
+
+# Generated logs and reports
+data/logs/*
+!data/logs/.gitkeep
+
+data/reports/*
+!data/reports/.gitkeep
+
+# Generated assets
+assets/sounds/*.wav

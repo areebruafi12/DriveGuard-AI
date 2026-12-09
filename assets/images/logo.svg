@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="56" viewBox="0 0 260 56">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
+  <path d="M28 4 L48 11 V28 C48 40 39 48 28 52 C17 48 8 40 8 28 V11 Z" fill="url(#g)"/>
+  <circle cx="28" cy="27" r="9" fill="none" stroke="#0b1220" stroke-width="3"/>
+  <circle cx="28" cy="27" r="2.6" fill="#0b1220"/>
+  <path d="M19 27 H37 M28 27 V36" stroke="#0b1220" stroke-width="3" stroke-linecap="round"/>
+  <text x="62" y="26" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#f1f5f9">DriveGuard</text>
+  <text x="62" y="46" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" letter-spacing="3" fill="#22d3ee">AI SAFETY MONITOR</text>
+</svg>
